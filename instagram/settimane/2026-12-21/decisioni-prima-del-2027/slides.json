@@ -1,0 +1,45 @@
+{
+ "theme": "dark",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "4 decisioni per la tua casa prima del 2027"
+  },
+  {
+   "t": "stake",
+   "h": "Il 2027 si prepara adesso.",
+   "p": "Prima di aprire il calendario dell'anno nuovo, quattro scelte da fare con calma.",
+   "img": "../../../media/stock/31762677.jpg"
+  },
+  {
+   "t": "photo",
+   "h": "01. Le date per te",
+   "p": "Decidi prima quali date tieni per te e la tua famiglia. Il resto si apre agli ospiti.",
+   "image": "../../../media/stock/19836798.jpg"
+  },
+  {
+   "t": "photo",
+   "h": "02. Che ospiti vuoi",
+   "p": "Famiglie, coppie, chi lavora da remoto: ognuno cerca una casa preparata in modo diverso.",
+   "image": "../../../media/stock/31817156.jpg"
+  },
+  {
+   "t": "photo",
+   "h": "03. Cosa sistemare",
+   "p": "I lavori si fanno quando la casa è vuota, non a stagione iniziata.",
+   "image": "../../../media/stock/6920614.jpg"
+  },
+  {
+   "t": "photo",
+   "h": "04. Chi se ne occupa",
+   "p": "Tu, un parente o un gestore: decidilo ora, non quando arriva il primo ospite.",
+   "image": "../../../media/stock/19689230.jpg"
+  },
+  {
+   "t": "cta",
+   "h": "Vuoi decidere con i numeri della tua casa?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}

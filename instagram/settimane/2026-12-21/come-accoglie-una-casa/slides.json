@@ -1,0 +1,30 @@
+{
+ "theme": "photo",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "Ogni casa ha un modo di accogliere",
+   "img": "../../../media/stock/19737857.jpg"
+  },
+  {
+   "t": "quote",
+   "q": "Un ospite ricorda come è stato accolto.",
+   "img": "../../../media/stock/22469110.jpg"
+  },
+  {
+   "t": "quote",
+   "q": "Le luci accese all'arrivo. Il letto fatto bene. Qualcuno che risponde."
+  },
+  {
+   "t": "quote",
+   "q": "Sono queste cose a far scegliere di tornare.",
+   "img": "../../../media/stock/2227832.jpg"
+  },
+  {
+   "t": "cta",
+   "h": "Vuoi che la tua casa accolga così?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}
