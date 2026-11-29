@@ -1,0 +1,56 @@
+{
+ "theme": "gold",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "Una prenotazione, dall'inizio alla fine",
+   "img": "../../../media/stock/8082228.jpg"
+  },
+  {
+   "t": "stake",
+   "h": "Arriva una prenotazione. Tu cosa fai?",
+   "p": "Niente. Ecco cosa succede dalla richiesta dell'ospite alla casa di nuovo pronta."
+  },
+  {
+   "t": "step",
+   "n": "01",
+   "label": "Passo",
+   "h": "La richiesta",
+   "p": "Le domande dell'ospite arrivano a noi. Rispondiamo noi, con chiarezza e in fretta."
+  },
+  {
+   "t": "step",
+   "n": "02",
+   "label": "Passo",
+   "h": "Prima dell'arrivo",
+   "p": "L'ospite riceve orari, indirizzo e istruzioni per entrare. Niente telefonate a te.",
+   "img": "../../../media/stock/37252541.jpg"
+  },
+  {
+   "t": "step",
+   "n": "03",
+   "label": "Passo",
+   "h": "Durante il soggiorno",
+   "p": "Se manca qualcosa o si rompe qualcosa, l'ospite chiama noi. Ce ne occupiamo noi."
+  },
+  {
+   "t": "step",
+   "n": "04",
+   "label": "Passo",
+   "h": "La partenza",
+   "p": "Pulizie e controllo della casa. Pronta per il prossimo ospite.",
+   "img": "../../../media/stock/16113326.jpg"
+  },
+  {
+   "t": "recap",
+   "h": "Tu, in tutto questo",
+   "items": ["Non rispondi ai messaggi", "Non consegni chiavi", "Non organizzi pulizie", "Pensi ad altro"]
+  },
+  {
+   "t": "cta",
+   "h": "Il primo ospite del 2027 lo gestiamo noi?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}

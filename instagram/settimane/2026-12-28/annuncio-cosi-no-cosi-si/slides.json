@@ -1,0 +1,51 @@
+{
+ "theme": "cream",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "Annuncio: così no, così sì",
+   "img": "../../../media/stock/16292080.jpg"
+  },
+  {
+   "t": "stake",
+   "h": "Le foto fanno aprire l'annuncio. Il testo fa prenotare.",
+   "p": "Chi cerca casa confronta tanti annunci in pochi minuti. Sceglie quello che risponde subito alle sue domande.",
+   "img": "../../../media/stock/35189706.jpg"
+  },
+  {
+   "t": "compare",
+   "h": "Il titolo",
+   "left": { "t": "Così no", "items": ["Splendido appartamento in centro", "Aggettivi che usano tutti"] },
+   "right": { "t": "Così sì", "items": ["Bilocale con terrazzo, a piedi dal mare", "Cosa c'è e dov'è"] }
+  },
+  {
+   "t": "compare",
+   "h": "La prima riga",
+   "left": { "t": "Così no", "items": ["Benvenuti nella nostra casa!", "Le informazioni arrivano dopo"] },
+   "right": { "t": "Così sì", "items": ["Due camere, terrazzo, parcheggio", "Le risposte prima delle domande"] }
+  },
+  {
+   "t": "compare",
+   "h": "I difetti",
+   "left": { "t": "Così no", "items": ["Non nominarli", "L'ospite li scopre all'arrivo"] },
+   "right": { "t": "Così sì", "items": ["Terzo piano senza ascensore", "L'ospite sceglie sapendolo"] }
+  },
+  {
+   "t": "photo",
+   "h": "Dove sei, detto bene",
+   "p": "Non «vicino a tutto»: il panificio sotto casa, la spiaggia a piedi, gli impianti in auto. Cose che l'ospite si immagina.",
+   "image": "../../../media/stock/34574357.jpg"
+  },
+  {
+   "t": "recap",
+   "h": "Prima di pubblicare",
+   "items": ["Titolo: cosa c'è e dov'è", "Le informazioni nella prima riga", "I difetti detti subito", "Dintorni concreti, non «vicino a tutto»"]
+  },
+  {
+   "t": "cta",
+   "h": "Vuoi un annuncio scritto e gestito da noi?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}

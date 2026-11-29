@@ -7,6 +7,8 @@ const STOCK = path.resolve(__dirname, '../../media/stock') + '/';
 const SW = 'file://' + path.resolve(__dirname, 'node_modules/@carrot-kpi/switzer-font/files/switzer-latin');
 const AR = 'file://' + path.resolve(__dirname, 'node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2');
 const covers = [
+  { d: '2027-01-01', k: 'photo', h: 'Una prenotazione,<br>dall\'inizio alla fine', img: '8082228.jpg', pos: '50% 50%' },
+  { d: '2026-12-28', k: 'photo', h: 'Annuncio:<br>così no, così sì', img: '16292080.jpg', pos: '50% 50%' },
   { d: '2026-12-25', k: 'black', n: '4.', h: 'Decisioni per la tua<br>casa prima del 2027' },
   { d: '2026-12-21', k: 'photo', h: 'Ogni casa ha un modo<br>di accogliere', img: '19737857.jpg', pos: '50% 50%' },
   { d: '2026-12-18', k: 'photo', h: '4 dubbi prima di<br>affidare la casa', img: '32647226.jpg', pos: '50% 50%' },
