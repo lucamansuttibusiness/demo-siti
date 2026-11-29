@@ -40,8 +40,13 @@ Stato: `bozza Metricool` → `pubblicato` (o `da girare` per i reel).
 | 2026-12-23 | reel | opinione | parlato in camera | 3 Nobody Tells You | risposta alle recensioni negative | "Nessuno ti dice che leggono anche la tua risposta" | da girare | |
 | 2026-12-25 | carosello | consiglio | dietro le quinte / slide foto | dark, copertina nera | pianificare il 2027 della casa | "4 decisioni per la tua casa prima del 2027" | pronto, bozza Metricool da caricare (403) | |
 | 2026-12-27 | reel | dietro le quinte | POV | 21 Mid-Sentence Start | resoconto al proprietario dopo il check-out | "...e a quel punto il telefono vibra" (contenuto da confermare) | da girare | |
+| 2026-12-28 | carosello | consiglio | confronto (slide compare "così no / così sì") | cream, copertina foto (stock) | testo dell'annuncio | "Annuncio: così no, così sì" | pronto, bozza Metricool da caricare (403) | |
+| 2026-12-30 | reel | opinione | parlato in camera | 26 The Superlative | velocità di risposta agli ospiti | "Il modo più veloce per perdere una prenotazione" | da girare | |
+| 2027-01-01 | carosello | offerta | come lavoriamo | gold, copertina foto (stock) | percorso di una prenotazione gestita | "Una prenotazione, dall'inizio alla fine" (passi 2-3 da confermare) | pronto, bozza Metricool da caricare (403) | |
+| 2027-01-03 | reel | dietro le quinte | prima/dopo | 13 Before And After, On Screen | letto pronto per l'ospite | "Questo è un letto rifatto in fretta" | da girare | |
 
 Nota 2026-11-01: risultati non aggiornati, Metricool ha risposto 403 sul brand 7743456. Il connettore vede solo il brand volleyinkasa.
 Nota 2026-11-08: di nuovo 403 su Metricool (brand 7743456, sia lettura sia creazione bozze): risultati non aggiornati, bozze della settimana 7 dicembre da caricare a mano o dopo aver dato accesso al brand.
 Nota 2026-11-15: terza settimana di 403 su Metricool (brand 7743456, lettura e creazione bozze; il connettore vede solo volleyinkasa): risultati non aggiornati, stato dei post 2-15 novembre non verificato, bozze 30 novembre - 18 dicembre da caricare.
 Nota 2026-11-22: quarta settimana di 403 su Metricool (brand 7743456, lettura, analytics e creazione bozze; il connettore vede solo volleyinkasa): risultati non aggiornati, bozze 30 novembre - 25 dicembre da caricare.
+Nota 2026-11-29: quinta settimana di 403 su Metricool (brand 7743456, lettura, analytics e creazione bozze; il connettore vede solo volleyinkasa): risultati non aggiornati, bozze 30 novembre - 1 gennaio da caricare.
