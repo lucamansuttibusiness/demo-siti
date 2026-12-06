@@ -1,0 +1,63 @@
+{
+ "theme": "dark",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "Regole della casa: 5 errori"
+  },
+  {
+   "t": "stake",
+   "h": "Le regole servono solo se vengono lette.",
+   "p": "Cinque errori che le rendono inutili, e come scriverle perché gli ospiti le rispettino.",
+   "img": "../../../media/stock/2227832.jpg"
+  },
+  {
+   "t": "err",
+   "n": "01",
+   "label": "Errore",
+   "h": "Una pagina intera",
+   "p": "Nessuno legge un elenco di trenta divieti. Tieni le poche regole che contano davvero."
+  },
+  {
+   "t": "err",
+   "n": "02",
+   "label": "Errore",
+   "h": "Dirle solo all'arrivo",
+   "p": "Le regole importanti vanno nell'annuncio. Chi non le accetta non prenota, e va bene così.",
+   "img": "../../../media/stock/22469110.jpg"
+  },
+  {
+   "t": "err",
+   "n": "03",
+   "label": "Errore",
+   "h": "Il tono da cartello",
+   "p": "\"È severamente vietato\" mette sulla difensiva. Si può essere chiari e gentili insieme."
+  },
+  {
+   "t": "err",
+   "n": "04",
+   "label": "Errore",
+   "h": "Nessun perché",
+   "p": "\"Niente scarpe sul parquet appena trattato\" si rispetta più di \"niente scarpe\".",
+   "img": "../../../media/stock/6585741.jpg"
+  },
+  {
+   "t": "err",
+   "n": "05",
+   "label": "Errore",
+   "h": "Tre versioni diverse",
+   "p": "Annuncio, messaggi e biglietto in casa devono dire la stessa cosa. Sempre."
+  },
+  {
+   "t": "recap",
+   "h": "Regole che funzionano",
+   "items": ["Poche", "Scritte nell'annuncio", "Gentili", "Con il perché", "Uguali ovunque"]
+  },
+  {
+   "t": "cta",
+   "h": "Vuoi che agli ospiti pensiamo noi?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}

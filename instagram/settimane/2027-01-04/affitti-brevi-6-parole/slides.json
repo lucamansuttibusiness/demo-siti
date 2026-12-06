@@ -1,0 +1,66 @@
+{
+ "theme": "cream",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "Affitti brevi: 6 parole da conoscere",
+   "img": "../../../media/stock/31817156.jpg"
+  },
+  {
+   "t": "stake",
+   "h": "Stai pensando di affittare la seconda casa?",
+   "p": "Sei parole che sentirai subito. Salvale: tornano utili quando parli con un gestore.",
+   "img": "../../../media/stock/19836798.jpg"
+  },
+  {
+   "t": "faq",
+   "n": "01",
+   "q": "Tasso di occupazione",
+   "a": "Quante notti la casa è prenotata rispetto a quelle in cui è disponibile.",
+   "label": "Parola"
+  },
+  {
+   "t": "faq",
+   "n": "02",
+   "q": "Prezzo medio a notte",
+   "a": "Quanto paga in media un ospite per una notte. Da solo non dice se l'anno va bene: va letto insieme all'occupazione.",
+   "img": "../../../media/stock/2725675.jpg",
+   "label": "Parola"
+  },
+  {
+   "t": "faq",
+   "n": "03",
+   "q": "Soggiorno minimo",
+   "a": "Il numero minimo di notti per prenotare. Si può cambiare in base alla stagione.",
+   "label": "Parola"
+  },
+  {
+   "t": "faq",
+   "n": "04",
+   "q": "Politica di cancellazione",
+   "a": "Cosa succede se l'ospite disdice: fino a quando può farlo e quanto gli viene rimborsato.",
+   "img": "../../../media/stock/6920614.jpg",
+   "label": "Parola"
+  },
+  {
+   "t": "faq",
+   "n": "05",
+   "q": "Self check-in",
+   "a": "L'ospite entra da solo con un codice o una cassetta per le chiavi, senza nessuno ad aspettarlo.",
+   "label": "Parola"
+  },
+  {
+   "t": "faq",
+   "n": "06",
+   "q": "Cambio ospiti",
+   "a": "Il tempo tra un check-out e il check-in successivo: pulizie, biancheria, controllo della casa.",
+   "label": "Parola"
+  },
+  {
+   "t": "cta",
+   "h": "Vuoi sapere come andrebbe la tua casa?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}
