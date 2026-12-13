@@ -1,0 +1,43 @@
+{
+ "theme": "gold",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "Casa vacanza: 7 scorte da avere sempre",
+   "img": "../../../media/stock/37252541.jpg"
+  },
+  {
+   "t": "stake",
+   "h": "Una lampadina fulminata non rovina un soggiorno.",
+   "p": "Lo rovina non avere quella di ricambio. Sette scorte da tenere in casa, da salvare.",
+   "img": "../../../media/stock/16113326.jpg"
+  },
+  {
+   "t": "check",
+   "h": "Camere e bagno",
+   "items": ["Un cambio di biancheria in più per ogni letto", "Cuscini e coperte di riserva", "Carta igienica e sacchi"],
+   "img": "../../../media/stock/19689230.jpg"
+  },
+  {
+   "t": "check",
+   "h": "Cucina e ripostiglio",
+   "items": ["Lampadine di ricambio", "Batterie per telecomandi", "Prodotti base per le pulizie", "Kit di primo soccorso"],
+   "img": "../../../media/stock/19737857.jpg"
+  },
+  {
+   "t": "quote",
+   "q": "Un armadio chiuso, solo per chi gestisce la casa."
+  },
+  {
+   "t": "recap",
+   "h": "Ogni cambio ospiti",
+   "items": ["Controlla cosa manca", "Aggiorna la lista sull'anta", "Riordina prima di finire"]
+  },
+  {
+   "t": "cta",
+   "h": "Vuoi che alle scorte pensiamo noi?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}

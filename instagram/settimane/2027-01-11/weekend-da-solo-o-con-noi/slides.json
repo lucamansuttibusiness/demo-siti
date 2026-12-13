@@ -1,0 +1,45 @@
+{
+ "theme": "dark",
+ "stock": true,
+ "slides": [
+  {
+   "t": "cover",
+   "h": "Momenti di un weekend: da solo o con noi"
+  },
+  {
+   "t": "stake",
+   "h": "Stessa casa, stesso weekend.",
+   "p": "Due modi di viverlo per chi la mette in affitto breve.",
+   "img": "../../../media/stock/31762677.jpg"
+  },
+  {
+   "t": "compare",
+   "h": "Venerdì sera: arrivano gli ospiti",
+   "left": {"t": "Da solo", "items": ["Guidi fino alla casa", "Aspetti chi è in ritardo"]},
+   "right": {"t": "Con Inkasa", "items": ["Gli ospiti li seguiamo noi", "Tu ceni a casa tua"]}
+  },
+  {
+   "t": "compare",
+   "h": "Sabato: arriva una domanda",
+   "left": {"t": "Da solo", "items": ["Rispondi dal telefono", "Ovunque tu sia"]},
+   "right": {"t": "Con Inkasa", "items": ["Rispondiamo noi", "Tu lo sai solo se serve"]}
+  },
+  {
+   "t": "compare",
+   "h": "Domenica: check-out",
+   "left": {"t": "Da solo", "items": ["Cerchi chi pulisce", "Controlli tu la casa"]},
+   "right": {"t": "Con Inkasa", "items": ["Pulizie organizzate", "Casa pronta per i prossimi"]}
+  },
+  {
+   "t": "photo",
+   "h": "Tu, intanto, sei altrove.",
+   "p": "La casa lavora anche quando non ci pensi.",
+   "image": "../../../media/stock/34574357.jpg"
+  },
+  {
+   "t": "cta",
+   "h": "Vuoi sapere come andrebbe la tua casa?",
+   "p": "Scrivici VALUTAZIONE in DM: stima gratuita."
+  }
+ ]
+}
