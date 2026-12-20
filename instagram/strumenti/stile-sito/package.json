@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@carrot-kpi/switzer-font": "^0.1.0",
+    "@fontsource-variable/archivo": "^5.3.1"
+  }
+}
