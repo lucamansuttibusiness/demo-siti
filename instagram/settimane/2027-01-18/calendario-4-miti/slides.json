@@ -1,0 +1,14 @@
+{
+ "theme": "cream",
+ "stock": true,
+ "slides": [
+  {"t": "cover", "h": "Affitti brevi: 4 miti sul calendario", "img": "../../../media/stock/32647226.jpg"},
+  {"t": "stake", "h": "Il calendario non si apre e basta.", "p": "Si regola. Quattro idee comuni che lasciano notti vuote nella tua seconda casa.", "img": "../../../media/stock/2227832.jpg"},
+  {"t": "myth", "n": "01", "myth": "Un soggiorno minimo alto vuol dire meno lavoro e stesso incasso.", "truth": "Meno lavoro sì, ma più buchi tra un ospite e l'altro. Va deciso per periodo."},
+  {"t": "myth", "n": "02", "myth": "Il calendario si apre a inizio anno e poi si lascia stare.", "truth": "Va guardato spesso: notti libere, festività, eventi in zona cambiano cosa conviene."},
+  {"t": "myth", "n": "03", "myth": "Aprire le date con molto anticipo conviene sempre.", "truth": "Solo se i prezzi di quelle date sono già pensati. Altrimenti le vendi al prezzo sbagliato."},
+  {"t": "myth", "n": "04", "myth": "Le notti singole tra due soggiorni sono perse.", "truth": "Spesso si riempiono con regole diverse solo per quelle date."},
+  {"t": "quote", "q": "Ogni notte vuota è una scelta. Meglio farla apposta.", "img": "../../../media/stock/16292080.jpg"},
+  {"t": "cta", "h": "Vuoi che il calendario lo seguiamo noi?", "p": "Scrivici VALUTAZIONE in DM: la stima è gratuita."}
+ ]
+}

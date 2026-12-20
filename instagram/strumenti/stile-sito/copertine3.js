@@ -7,6 +7,8 @@ const STOCK = path.resolve(__dirname, '../../media/stock') + '/';
 const SW = 'file://' + path.resolve(__dirname, 'node_modules/@carrot-kpi/switzer-font/files/switzer-latin');
 const AR = 'file://' + path.resolve(__dirname, 'node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2');
 const covers = [
+  { d: '2027-01-22', k: 'photo', h: 'Una casa ben gestita<br>non si nota', img: '22469110.jpg', pos: '50% 50%' },
+  { d: '2027-01-18', k: 'photo', h: 'Affitti brevi: 4 miti<br>sul calendario', img: '32647226.jpg', pos: '50% 50%' },
   { d: '2027-01-15', k: 'black', n: '3.', h: 'Momenti di un weekend:<br>da solo o con noi' },
   { d: '2027-01-11', k: 'photo', h: 'Casa vacanza:<br>7 scorte da avere sempre', img: '37252541.jpg', pos: '50% 50%' },
   { d: '2027-01-08', k: 'photo', h: 'Affitti brevi:<br>6 parole da conoscere', img: '31817156.jpg', pos: '50% 50%' },

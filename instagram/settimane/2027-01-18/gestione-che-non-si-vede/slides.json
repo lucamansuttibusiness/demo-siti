@@ -1,0 +1,11 @@
+{
+ "theme": "photo",
+ "stock": true,
+ "slides": [
+  {"t": "cover", "h": "Una casa ben gestita non si nota", "img": "../../../media/stock/22469110.jpg"},
+  {"t": "quote", "q": "Nessun ospite scrive: il letto era fatto bene.", "img": "../../../media/stock/8082228.jpg"},
+  {"t": "quote", "q": "Lo scrive solo quando non lo era."},
+  {"t": "quote", "q": "Il nostro lavoro è che nessuno se ne accorga.", "img": "../../../media/stock/6585741.jpg"},
+  {"t": "cta", "h": "Vuoi una casa che si ricorda per i motivi giusti?", "p": "Scrivici VALUTAZIONE in DM: la stima è gratuita."}
+ ]
+}
