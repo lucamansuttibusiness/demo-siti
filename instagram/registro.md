@@ -52,6 +52,10 @@ Stato: `bozza Metricool` → `pubblicato` (o `da girare` per i reel).
 | 2027-01-13 | reel | opinione | risposta a una domanda | 16 The Verbatim Question | uso personale della seconda casa | "Ma se la affitto, la casa posso ancora usarla io?" | da girare | |
 | 2027-01-15 | carosello | offerta | da solo vs con Inkasa (slide compare) | dark, copertina nera | weekend del proprietario da solo o con un gestore | "Momenti di un weekend: da solo o con noi" | pronto, bozza Metricool da caricare (403) | |
 | 2027-01-17 | reel | dietro le quinte | senza parlato, serie "Il primo minuto" ep. 2 | 14 The Callout | camera pronta per l'ospite | "Chi affitta la seconda casa: questa è la stanza che conta di più" | da girare | |
+| 2027-01-18 | carosello | consiglio | mito vs realtà (slide myth) | cream, copertina foto (stock) | calendario e soggiorno minimo | "Affitti brevi: 4 miti sul calendario" | pronto, bozza Metricool da caricare (403) | |
+| 2027-01-20 | reel | opinione | parlato in camera | 7 Wrong Way, Right Way | pulizie tra un ospite e l'altro | "Stai risparmiando sulle pulizie nel modo sbagliato" | da girare | |
+| 2027-01-22 | carosello | rotazione libera (brand) | frase manifesto (slide quote) | photo (stock), copertina foto | gestione che non si vede | "Una casa ben gestita non si nota" | pronto, bozza Metricool da caricare (403) | |
+| 2027-01-24 | reel | dietro le quinte | senza parlato, serie "Il primo minuto" ep. 3 | 11 Numbered With A Favourite | cucina pronta per l'ospite | "4 cose che l'ospite apre in cucina. La terza è quella che nessuno controlla." | da girare | |
 
 Nota 2026-11-01: risultati non aggiornati, Metricool ha risposto 403 sul brand 7743456. Il connettore vede solo il brand volleyinkasa.
 Nota 2026-11-08: di nuovo 403 su Metricool (brand 7743456, sia lettura sia creazione bozze): risultati non aggiornati, bozze della settimana 7 dicembre da caricare a mano o dopo aver dato accesso al brand.
@@ -60,3 +64,4 @@ Nota 2026-11-22: quarta settimana di 403 su Metricool (brand 7743456, lettura, a
 Nota 2026-11-29: quinta settimana di 403 su Metricool (brand 7743456, lettura, analytics e creazione bozze; il connettore vede solo volleyinkasa): risultati non aggiornati, bozze 30 novembre - 1 gennaio da caricare.
 Nota 2026-12-06: sesta settimana di 403 su Metricool (brand 7743456, lettura, analytics e creazione bozze; il connettore vede solo volleyinkasa): risultati non aggiornati, bozze 30 novembre - 8 gennaio da caricare.
 Nota 2026-12-13: settima settimana di 403 su Metricool (brand 7743456, lettura e creazione bozze; il connettore vede solo volleyinkasa): risultati non aggiornati, bozze 30 novembre - 15 gennaio da caricare.
+Nota 2026-12-20: ottava settimana di 403 su Metricool (brand 7743456, lettura, analytics e creazione bozze; il connettore vede solo volleyinkasa): risultati non aggiornati, bozze 30 novembre - 22 gennaio da caricare.
